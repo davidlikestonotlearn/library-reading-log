@@ -1,0 +1,147 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #f4f3f1;
+  color: #1e1e1e;
+}
+
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 2rem;
+  background: #2b2d42;
+  color: white;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 1.4rem;
+}
+
+#new-book-btn {
+  background: #ef8354;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+#new-book-btn:hover {
+  background: #d9713f;
+}
+
+.library-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1.2rem;
+  padding: 2rem;
+}
+
+.book-card {
+  background: white;
+  border-radius: 10px;
+  padding: 1rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.book-title {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.book-author,
+.book-pages {
+  margin: 0;
+  color: #555;
+  font-size: 0.9rem;
+}
+
+.toggle-read-btn,
+.remove-btn {
+  margin-top: 0.5rem;
+  border: none;
+  border-radius: 6px;
+  padding: 0.5rem;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.toggle-read-btn {
+  background: #8d99ae;
+  color: white;
+}
+
+.remove-btn {
+  background: #d64545;
+  color: white;
+}
+
+/* Dialog / form */
+#book-dialog {
+  border: none;
+  border-radius: 10px;
+  padding: 1.5rem;
+  width: 300px;
+}
+
+#book-dialog::backdrop {
+  background: rgba(0, 0, 0, 0.4);
+}
+
+#book-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+#book-form label {
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+#book-form input[type="text"],
+#book-form input[type="number"] {
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.6rem;
+  margin-top: 0.5rem;
+}
+
+.form-actions button {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#submit-btn {
+  background: #ef8354;
+  color: white;
+}
+
+#cancel-btn {
+  background: #eee;
+}
